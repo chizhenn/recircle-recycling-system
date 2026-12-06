@@ -3,6 +3,7 @@
 System analysis and design of **ReCircle**, a website that encourages Universiti Malaya students to recycle. It brings together a recycling-awareness blog, an interactive map of recycling points, a points-and-rewards system with a leaderboard, and personal contribution dashboards.
 
 System Analysis, Modelling & Design group project. 
+
 My role was **UI Designer**: interface layouts, design consistency, and user testing of the design.
 
 **Tools:** Lucidchart (UML, DFD and ERD), Wix (prototype), Google Maps embed, Google Forms (fact-finding survey)
